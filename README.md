@@ -15,3 +15,14 @@ A Blue Pill-style development board built around the STM32F103C8T6, designed fro
 ## Status
 - Rev A: schematic done, PCB routed, DRC clean, Gerbers generated
 - Not fabricated yet
+
+## Rev A design notes
+- Swapped PB5-PB7 and PA5-PA7 between headers J4 and J6 so the last routes were shorter.
+- Moved the BOOT0 pull-down (R1) off the top of U1, because it blocked the PB5-PB7 breakout.
+- Fixed an isolated GND copper island at the J4 GND pad with a stitching via.
+- Hid value text on the silkscreen and kept only reference designators.
+- Final checks: DRC 0 errors, 0 warnings, 0 unconnected, schematic parity clean.
+
+## Rev B (planned)
+- Choose the real 8 MHz crystal and recalculate load caps: C = 2 x (CL - Cstray).
+- Fix anything found during bring-up.
